@@ -1,14 +1,17 @@
 # InnerSource Commons Website
 
-This repo is powering the InnerSource Commons Website at [innersourcecommons.org][].
+> **This repository no longer powers the website.**
+> [innersourcecommons.org][] now runs on WordPress, so changes made here do not appear on the site.
+> What follows describes the former Hugo site and is kept for reference.
 
-The site is built with Hugo framework. All content is located at the `content` folder.
+The site was built with the Hugo framework.
+All content is located at the `content` folder.
 
 ## How to change information on the site
 
 It can be done easily via editing the content in this repository.
 Just make changes through GitHub UI or clone the repository to your computer and push to remote.
-Create a Pull Request and after the review changes will be automatically uploaded to the site.
+Create a Pull Request for review.
 
 ### Adding Widgets
 
